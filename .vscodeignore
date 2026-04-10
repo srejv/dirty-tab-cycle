@@ -1,0 +1,7 @@
+src/
+tsconfig.json
+**/*.map
+**/*.ts
+node_modules/.bin/
+node_modules/@types/
+src/test/

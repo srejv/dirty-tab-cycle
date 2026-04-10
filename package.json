@@ -1,0 +1,46 @@
+{
+  "name": "dirty-tab-cycle",
+  "displayName": "Dirty Tab Cycle",
+  "description": "Cycle forward and backward through open unsaved editors in tab order.",
+  "version": "0.0.1",
+  "publisher": "srejv",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "repository": { "type": "git", "url": "https://github.com/srejv/dirty-tab-cycle.git"},
+  "bugs": { "url": "https://github.com/srejv/dirty-tab-cycle/issues" },
+  "homepage": "https://github.com/srejv/dirty-tab-cycle#readme",
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "dirtyTabCycle.cycleForward",
+        "title": "Dirty Tab Cycle: Next Unsaved Editor",
+        "category": "Navigation"
+      },
+      {
+        "command": "dirtyTabCycle.cycleBackward",
+        "title": "Dirty Tab Cycle: Previous Unsaved Editor",
+        "category": "Navigation"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test:unit": "mocha --ui tdd \"out/test/unit/**/*.test.js\"",
+    "test:integration": "node ./out/test/integration/runTest.js",
+    "test": "npm run compile && npm run test:unit && npm run test:integration"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.15.3",
+    "@types/vscode": "^1.90.0",
+    "@vscode/test-electron": "^2.5.2",
+    "mocha": "^11.2.2",
+    "typescript": "^5.8.3"
+  }
+}
