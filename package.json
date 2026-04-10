@@ -4,6 +4,7 @@
   "description": "Cycle forward and backward through open unsaved editors in tab order.",
   "version": "0.0.1",
   "publisher": "srejv",
+  "author": {"name": "Oscar Dragén" },
   "engines": {
     "vscode": "^1.90.0"
   },
