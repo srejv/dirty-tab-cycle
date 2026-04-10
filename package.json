@@ -6,9 +6,21 @@
   "publisher": "srejv",
   "author": {"name": "Oscar Dragén" },
   "license": "MIT",
+  "keywords": [
+    "unsaved",
+    "dirty tabs",
+    "dirty editors",
+    "navigation",
+    "tabs",
+    "editor"
+  ],
+  "markdown": "github",
   "engines": {
     "vscode": "^1.90.0"
   },
+  "extensionKind": [
+    "ui"
+  ],
   "repository": { "type": "git", "url": "https://github.com/srejv/dirty-tab-cycle.git"},
   "bugs": { "url": "https://github.com/srejv/dirty-tab-cycle/issues" },
   "homepage": "https://github.com/srejv/dirty-tab-cycle#readme",
