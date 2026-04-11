@@ -24,6 +24,11 @@
   "repository": { "type": "git", "url": "https://github.com/srejv/dirty-tab-cycle.git"},
   "bugs": { "url": "https://github.com/srejv/dirty-tab-cycle/issues" },
   "homepage": "https://github.com/srejv/dirty-tab-cycle#readme",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#183153",
+    "theme": "dark"
+  },
   "categories": [
     "Other"
   ],
