@@ -5,3 +5,4 @@ tsconfig.json
 node_modules/.bin/
 node_modules/@types/
 src/test/
+out/test/
